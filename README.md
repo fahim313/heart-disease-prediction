@@ -1,4 +1,4 @@
-# Heart Disease Prediction System
+# CardioInsight – Explainable Heart Disease Risk Prediction
 
 A machine learning web application that estimates the likelihood of heart disease from 13 health measurements. It uses a Random Forest classifier and SHAP (SHapley Additive exPlanations) to show which factors influenced each prediction.
 
